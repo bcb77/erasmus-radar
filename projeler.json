@@ -1,5 +1,20 @@
 [
     {
+        "baslik": "GreenSteps",
+        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/greensteps.15545/",
+        "platform": "SALTO-YOUTH"
+    },
+    {
+        "baslik": "Ücretsiz Yabancı Dil Sertifikası Veren 6 Online Eğitim Platformu",
+        "link": "https://www.erasmusgram.com/ucretsiz-yabanci-dil-sertifikasi-veren-6-online-egitim-platformu/",
+        "platform": "Erasmusgram"
+    },
+    {
+        "baslik": "Portekiz : 12 Gün Erasmus+ Projesi",
+        "link": "https://www.erasmusgram.com/portekiz-12-gun-erasmus-projesi/",
+        "platform": "Erasmusgram"
+    },
+    {
         "baslik": "Norveç , Bergen : 5 Gün Erasmus+ Projesi",
         "link": "https://www.erasmusgram.com/norvec-bergen-5-gun-erasmus-projesi/",
         "platform": "Erasmusgram"
@@ -133,20 +148,5 @@
         "baslik": "Myths and Realities of Learning",
         "link": "https://www.salto-youth.net/tools/european-training-calendar/training/myths-and-realities-of-learning.15540/",
         "platform": "SALTO-YOUTH"
-    },
-    {
-        "baslik": "EuroPeers Training Course",
-        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/europeers-training-course.15523/",
-        "platform": "SALTO-YOUTH"
-    },
-    {
-        "baslik": "TIC TAC - Training Course & Partnership Building Activity Mobility of Youth Workers",
-        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/tic-tac-training-course-partnership-building-activity-mobility-of-youth-workers.15443/",
-        "platform": "SALTO-YOUTH"
-    },
-    {
-        "baslik": "Portekiz , Evora : 8 Gün Gençlik Değişimi",
-        "link": "https://www.erasmusgram.com/portekiz-evora-8-gun-genclik-degisimi/",
-        "platform": "Erasmusgram"
     }
 ]
