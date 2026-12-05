@@ -1,5 +1,15 @@
 [
     {
+        "baslik": "Life in It Training Course",
+        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/life-in-it-training-course.15385/",
+        "platform": "SALTO-YOUTH"
+    },
+    {
+        "baslik": "Tools 4 (ex)change",
+        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/tools-4-ex-change.15573/",
+        "platform": "SALTO-YOUTH"
+    },
+    {
         "baslik": "Volunteering for ALL - Norway 2027",
         "link": "https://www.salto-youth.net/tools/european-training-calendar/training/volunteering-for-all-norway-2027.15539/",
         "platform": "SALTO-YOUTH"
@@ -137,16 +147,6 @@
     {
         "baslik": "Turistik Doğu Ekspresi 2026-2027: Tren Bileti Satışları Başlıyor",
         "link": "https://www.erasmusgram.com/turistik-dogu-ekspresi-2026-2027-tren-bileti-satislari-basliyor/",
-        "platform": "Erasmusgram"
-    },
-    {
-        "baslik": "İspanya , Guriezo : 7 Gün Erasmus+ Projesi",
-        "link": "https://www.erasmusgram.com/ispanya-guriezo-7-gun-erasmus-projesi/",
-        "platform": "Erasmusgram"
-    },
-    {
-        "baslik": "Pegasus Kampanya :  Bir Sonraki Uçuşun 1 TL + Vergiler",
-        "link": "https://www.erasmusgram.com/pegasus-kampanya-bir-sonraki-ucusun-1-tl-vergiler/",
         "platform": "Erasmusgram"
     }
 ]
