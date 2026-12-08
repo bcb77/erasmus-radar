@@ -1,5 +1,10 @@
 [
     {
+        "baslik": "Financial Education - Money Matters: Take Control of Your Financial Future",
+        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/financial-education-money-matters-take-control-of-your-financial-future.15551/",
+        "platform": "SALTO-YOUTH"
+    },
+    {
         "baslik": "EAC EMPOWER Impact: Mutual Value - Inviting Quiet Voices",
         "link": "https://www.salto-youth.net/tools/european-training-calendar/training/eac-empower-impact-mutual-value-inviting-quiet-voices.15586/",
         "platform": "SALTO-YOUTH"
@@ -142,11 +147,6 @@
     {
         "baslik": "Paradise Sol",
         "link": "https://www.salto-youth.net/tools/european-training-calendar/training/paradise-sol.15582/",
-        "platform": "SALTO-YOUTH"
-    },
-    {
-        "baslik": "Sharing Paths, Strenghthening Families",
-        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/sharing-paths-strenghthening-families.15497/",
         "platform": "SALTO-YOUTH"
     }
 ]
