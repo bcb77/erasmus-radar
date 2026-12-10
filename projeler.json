@@ -1,5 +1,20 @@
 [
     {
+        "baslik": "Egal'Asso: Gender Equality in Associations",
+        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/egal-asso-gender-equality-in-associations.15607/",
+        "platform": "SALTO-YOUTH"
+    },
+    {
+        "baslik": "Polonya , Starogard Gdanski : Kısa Dönem Erasmus+ Projesi",
+        "link": "https://www.erasmusgram.com/polonya-starogard-gdanski-kisa-donem-erasmus-projesi/",
+        "platform": "Erasmusgram"
+    },
+    {
+        "baslik": "Almanya , Stuttgart : Uzun Dönem Erasmus+ Projesi",
+        "link": "https://www.erasmusgram.com/almanya-stuttgart-uzun-donem-erasmus-projesi/",
+        "platform": "Erasmusgram"
+    },
+    {
         "baslik": "Unwrap Your Year: A Little Gift of Reflection to Yourself",
         "link": "https://www.salto-youth.net/tools/european-training-calendar/training/unwrap-your-year-a-little-gift-of-reflection-to-yourself.15590/",
         "platform": "SALTO-YOUTH"
@@ -133,20 +148,5 @@
         "baslik": "Think Twice: PBA for Media Literacy and Critical Thinking",
         "link": "https://www.salto-youth.net/tools/european-training-calendar/training/think-twice-pba-for-media-literacy-and-critical-thinking.15570/",
         "platform": "SALTO-YOUTH"
-    },
-    {
-        "baslik": "Participatory Learning through Arts for Youth | IMMERSION LAB",
-        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/participatory-learning-through-arts-for-youth-immersion-lab.15501/",
-        "platform": "SALTO-YOUTH"
-    },
-    {
-        "baslik": "İsveç , Molkom : Yaz Dönemi Kısa Dönem Erasmus+ Projesi – Masraflar Karşılanıyor",
-        "link": "https://www.erasmusgram.com/isvec-molkom-yaz-donemi-kisa-donem-erasmus-projesi-masraflar-karsilaniyor/",
-        "platform": "Erasmusgram"
-    },
-    {
-        "baslik": "Polonya , Poznan : Kısa Dönem Erasmus+ Projesi",
-        "link": "https://www.erasmusgram.com/polonya-poznan-kisa-donem-erasmus-projesi/",
-        "platform": "Erasmusgram"
     }
 ]
