@@ -1,5 +1,20 @@
 [
     {
+        "baslik": "T.E.S.T. - Testing Educational Sustainability Tools",
+        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/t-e-s-t-testing-educational-sustainability-tools.15579/",
+        "platform": "SALTO-YOUTH"
+    },
+    {
+        "baslik": "Portekiz Eğitim Kursu Projesi",
+        "link": "https://www.eplusturkiye.org/proje/portekiz-erasmus-egitim-kursu-2026/",
+        "platform": "Erasmus+ Türkiye"
+    },
+    {
+        "baslik": "Polonya Eğitim Kursu Projesi",
+        "link": "https://www.eplusturkiye.org/proje/polonya-erasmus-ortaklik-gelistirme-egitimi/",
+        "platform": "Erasmus+ Türkiye"
+    },
+    {
         "baslik": "Egal'Asso: Gender Equality in Associations",
         "link": "https://www.salto-youth.net/tools/european-training-calendar/training/egal-asso-gender-equality-in-associations.15607/",
         "platform": "SALTO-YOUTH"
@@ -133,20 +148,5 @@
         "baslik": "Amerika : Obama Vakfı Ücretsiz Liderlik Programı",
         "link": "https://www.erasmusgram.com/amerika-obama-vakfi-ucretsiz-liderlik-programi/",
         "platform": "Erasmusgram"
-    },
-    {
-        "baslik": "TC WINTER 27 - Adventure and Experiential Learning for Personal Growth & Wellbeing",
-        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/tc-winter-27-adventure-and-experiential-learning-for-personal-growth-wellbeing.15439/",
-        "platform": "SALTO-YOUTH"
-    },
-    {
-        "baslik": "Europe Talks Solidarity: Is solidarity important for young people today?",
-        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/europe-talks-solidarity-is-solidarity-important-for-young-people-today.15577/",
-        "platform": "SALTO-YOUTH"
-    },
-    {
-        "baslik": "Think Twice: PBA for Media Literacy and Critical Thinking",
-        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/think-twice-pba-for-media-literacy-and-critical-thinking.15570/",
-        "platform": "SALTO-YOUTH"
     }
 ]
