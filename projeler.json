@@ -1,5 +1,35 @@
 [
     {
+        "baslik": "AI and IT tools for youth workers",
+        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/ai-and-it-tools-for-youth-workers.15517/",
+        "platform": "SALTO-YOUTH"
+    },
+    {
+        "baslik": "“EntreEDUDev – Developing entrepreneurial educational activities”",
+        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/entreedudev-developing-entrepreneurial-educational-activities.15594/",
+        "platform": "SALTO-YOUTH"
+    },
+    {
+        "baslik": "Move, Play, Create : Circus and Physical Theatre as Tools for Youth Work",
+        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/move-play-create-circus-and-physical-theatre-as-tools-for-youth-work.15409/",
+        "platform": "SALTO-YOUTH"
+    },
+    {
+        "baslik": "Soulo - Moving Through Culture",
+        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/soulo-moving-through-culture.15489/",
+        "platform": "SALTO-YOUTH"
+    },
+    {
+        "baslik": "Estonya, Saku: 7 Günlük Erasmus+ Gençlik Değişimi",
+        "link": "https://www.erasmusgram.com/estonya-saku-7-gunluk-erasmus-genclik-degisimi/",
+        "platform": "Erasmusgram"
+    },
+    {
+        "baslik": "Erasmus Dil Sınavı Örnekleri 2027 – 30 Üniversitenin Çıkmış Soruları, PDF ve Cevap Anahtarları",
+        "link": "https://www.erasmusgram.com/erasmus-dil-sinavi-ornekleri-2027-30-universitenin-cikmis-sorulari-pdf-ve-cevap-anahtarlari/",
+        "platform": "Erasmusgram"
+    },
+    {
         "baslik": "Romanya Gençlik Değişimi Projesi",
         "link": "https://www.eplusturkiye.org/proje/romanya-genclik-degisimi-projesi-33/",
         "platform": "Erasmus+ Türkiye"
@@ -118,35 +148,5 @@
         "baslik": "Letonya, Daugavpils: 7 Gün Erasmus+ Projesi",
         "link": "https://www.erasmusgram.com/letonya-daugavpils-7-gun-erasmus-projesi/",
         "platform": "Erasmusgram"
-    },
-    {
-        "baslik": "İspanya, Madrid: 5 Gün Erasmus+ Projesi",
-        "link": "https://www.erasmusgram.com/ispanya-madrid-5-gun/",
-        "platform": "Erasmusgram"
-    },
-    {
-        "baslik": "Financial Education - Money Matters: Take Control of Your Financial Future",
-        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/financial-education-money-matters-take-control-of-your-financial-future.15551/",
-        "platform": "SALTO-YOUTH"
-    },
-    {
-        "baslik": "EAC EMPOWER Impact: Mutual Value - Inviting Quiet Voices",
-        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/eac-empower-impact-mutual-value-inviting-quiet-voices.15586/",
-        "platform": "SALTO-YOUTH"
-    },
-    {
-        "baslik": "Almanya Gençlik Değişimi Projesi",
-        "link": "https://www.eplusturkiye.org/proje/almanya-genclik-degisimi-projesi-43/",
-        "platform": "Erasmus+ Türkiye"
-    },
-    {
-        "baslik": "Almanya Gençlik Değişimi Projesi",
-        "link": "https://www.eplusturkiye.org/proje/almanya-genclik-degisimi-projesi-44/",
-        "platform": "Erasmus+ Türkiye"
-    },
-    {
-        "baslik": "Small steps, big impact: Developing KA153 projects",
-        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/small-steps-big-impact-developing-ka153-projects.15598/",
-        "platform": "SALTO-YOUTH"
     }
 ]
