@@ -1,5 +1,30 @@
 [
     {
+        "baslik": "Game Based Learning for Everyone",
+        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/game-based-learning-for-everyone.15610/",
+        "platform": "SALTO-YOUTH"
+    },
+    {
+        "baslik": "Early Teens in LAGs: Methods That Matter",
+        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/early-teens-in-lags-methods-that-matter.15612/",
+        "platform": "SALTO-YOUTH"
+    },
+    {
+        "baslik": "Developing Erasmus+ KA2 Small-Scale Partnerships Between the United Kingdom and Greece",
+        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/developing-erasmus-ka2-small-scale-partnerships-between-the-united-kingdom-and-greece.15635/",
+        "platform": "SALTO-YOUTH"
+    },
+    {
+        "baslik": "Portekiz ve Kuzey Makedonya’da Kısa Dönem Erasmus+ ESC Projesi: 20 Katılımcı Aranıyor",
+        "link": "https://www.erasmusgram.com/portekiz-ve-kuzey-makedonyada-kisa-donem-erasmus-esc-projesi-20-katilimci-araniyor/",
+        "platform": "Erasmusgram"
+    },
+    {
+        "baslik": "Sabancı’dan 500 Üniversiteli için Ücretsiz ve Sertifikalı İngilizce Fırsatım Programı",
+        "link": "https://www.erasmusgram.com/sabancidan-500-universiteli-icin-ucretsiz-ve-sertifikali-ingilizce-firsatim-programi/",
+        "platform": "Erasmusgram"
+    },
+    {
         "baslik": "Avusturya’da Erasmus+ Gençlik Değişimi: Viyana için Türk Katılımcılar Aranıyor",
         "link": "https://www.erasmusgram.com/avusturyada-erasmus-genclik-degisimi-viyana-icin-turk-katilimcilar-araniyor/",
         "platform": "Erasmusgram"
@@ -123,30 +148,5 @@
         "baslik": "İBB’den Üniversite Öğrencilerine 20.000 TL Kira ve Fatura Desteği 2026-2027",
         "link": "https://www.erasmusgram.com/ibbden-universite-ogrencilerine-20-000-tl-kira-ve-fatura-destegi-2026-2027/",
         "platform": "Erasmusgram"
-    },
-    {
-        "baslik": "Çekya : 4 Gün Erasmus+ Projesi",
-        "link": "https://www.erasmusgram.com/cekya-4-gun-erasmus-projesi/",
-        "platform": "Erasmusgram"
-    },
-    {
-        "baslik": "Almanya , Münih : 6 Gün Erasmus+ Projesi – Masraflar Karşılanıyor",
-        "link": "https://www.erasmusgram.com/almanya-munih-6-gun-erasmus-projesi-masraflar-karsilaniyor/",
-        "platform": "Erasmusgram"
-    },
-    {
-        "baslik": "T.E.S.T. - Testing Educational Sustainability Tools",
-        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/t-e-s-t-testing-educational-sustainability-tools.15579/",
-        "platform": "SALTO-YOUTH"
-    },
-    {
-        "baslik": "Portekiz Eğitim Kursu Projesi",
-        "link": "https://www.eplusturkiye.org/proje/portekiz-erasmus-egitim-kursu-2026/",
-        "platform": "Erasmus+ Türkiye"
-    },
-    {
-        "baslik": "Polonya Eğitim Kursu Projesi",
-        "link": "https://www.eplusturkiye.org/proje/polonya-erasmus-ortaklik-gelistirme-egitimi/",
-        "platform": "Erasmus+ Türkiye"
     }
 ]
