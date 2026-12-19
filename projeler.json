@@ -1,5 +1,10 @@
 [
     {
+        "baslik": "Youth Work & Media Literacy in Malaga - Spain",
+        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/youth-work-media-literacy-in-malaga-spain.15633/",
+        "platform": "SALTO-YOUTH"
+    },
+    {
         "baslik": "Kuzey Makedonya Gençlik Değişimi Projesi",
         "link": "https://www.eplusturkiye.org/proje/kuzey-makedonya-genclik-degisimi-gostivar-2027/",
         "platform": "Erasmus+ Türkiye"
@@ -143,10 +148,5 @@
         "baslik": "Portekiz , Oliveira de Azeméis : Kısa Dönem Erasmus+ Projesi",
         "link": "https://www.erasmusgram.com/portekiz-oliveira-de-azemeis-kisa-donem-erasmus-projesi/",
         "platform": "Erasmusgram"
-    },
-    {
-        "baslik": "DARKless",
-        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/darkless.15600/",
-        "platform": "SALTO-YOUTH"
     }
 ]
