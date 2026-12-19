@@ -1,5 +1,10 @@
 [
     {
+        "baslik": "Erasmus+ Vote in action",
+        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/erasmus-vote-in-action.15563/",
+        "platform": "SALTO-YOUTH"
+    },
+    {
         "baslik": "Youth Work & Media Literacy in Malaga - Spain",
         "link": "https://www.salto-youth.net/tools/european-training-calendar/training/youth-work-media-literacy-in-malaga-spain.15633/",
         "platform": "SALTO-YOUTH"
@@ -143,10 +148,5 @@
         "baslik": "Romanya Gençlik Değişimi Projesi",
         "link": "https://www.eplusturkiye.org/proje/romanya-genclik-degisimi-projesi-33/",
         "platform": "Erasmus+ Türkiye"
-    },
-    {
-        "baslik": "Portekiz , Oliveira de Azeméis : Kısa Dönem Erasmus+ Projesi",
-        "link": "https://www.erasmusgram.com/portekiz-oliveira-de-azemeis-kisa-donem-erasmus-projesi/",
-        "platform": "Erasmusgram"
     }
 ]
