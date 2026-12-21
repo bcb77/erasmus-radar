@@ -1,5 +1,25 @@
 [
     {
+        "baslik": "Human Seeds: A training for trainers in Peace Education and Mediation",
+        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/human-seeds-a-training-for-trainers-in-peace-education-and-mediation.15601/",
+        "platform": "SALTO-YOUTH"
+    },
+    {
+        "baslik": "Empowering Youth Workers in the Age of AI",
+        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/empowering-youth-workers-in-the-age-of-ai.15645/",
+        "platform": "SALTO-YOUTH"
+    },
+    {
+        "baslik": "Connecting Communities, Shaping Belonging:  Migration, Participation and Diverse Forms of Expression",
+        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/connecting-communities-shaping-belonging-migration-participation-and-diverse-forms-of-expression.15631/",
+        "platform": "SALTO-YOUTH"
+    },
+    {
+        "baslik": "ICT&SM 4.0: Advancing Digital Youth Work for Civic Engagement",
+        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/ict-sm-4-0-advancing-digital-youth-work-for-civic-engagement.15309/",
+        "platform": "SALTO-YOUTH"
+    },
+    {
         "baslik": "Tales of Transformation 2.0: Training Course on Empowering Youth Workers and Leaders through Ethical Storytelling",
         "link": "https://www.salto-youth.net/tools/european-training-calendar/training/tales-of-transformation-2-0-training-course-on-empowering-youth-workers-and-leaders-through-ethical-storytelling.15637/",
         "platform": "SALTO-YOUTH"
@@ -128,25 +148,5 @@
         "baslik": "Çin : 4 Gün Uluslararası Seminer – Masraflar Karşılanıyor",
         "link": "https://www.erasmusgram.com/cin-4-gun-uluslararasi-seminer-masraflar-karsilaniyor/",
         "platform": "Erasmusgram"
-    },
-    {
-        "baslik": "İtalya’da 8 Günlük Erasmus+ Gençlik Değişimi: Türkiye’den 5 Katılımcı Aranıyor",
-        "link": "https://www.erasmusgram.com/italyada-8-gunluk-erasmus-genclik-degisimi-turkiyeden-5-katilimci-araniyor/",
-        "platform": "Erasmusgram"
-    },
-    {
-        "baslik": "Avusturya’da Tam Finansmanlı Yaz Araştırma Programı: Aylık 820 Euro Destek",
-        "link": "https://www.erasmusgram.com/avusturyada-tam-finansmanli-yaz-arastirma-programi-aylik-820-euro-destek/",
-        "platform": "Erasmusgram"
-    },
-    {
-        "baslik": "AI and IT tools for youth workers",
-        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/ai-and-it-tools-for-youth-workers.15517/",
-        "platform": "SALTO-YOUTH"
-    },
-    {
-        "baslik": "“EntreEDUDev – Developing entrepreneurial educational activities”",
-        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/entreedudev-developing-entrepreneurial-educational-activities.15594/",
-        "platform": "SALTO-YOUTH"
     }
 ]
