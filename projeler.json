@@ -1,5 +1,20 @@
 [
     {
+        "baslik": "Pegasus : Yurt İçi Uçak Biletlerinde %40 İndirim!",
+        "link": "https://www.erasmusgram.com/pegasus-yurt-ici-ucak-biletlerinde-%40-indirim/",
+        "platform": "Erasmusgram"
+    },
+    {
+        "baslik": "Azerbaycan, Bakü: 2 Aylık ESC Gönüllülük Projesi",
+        "link": "https://www.erasmusgram.com/azerbaycan-baku-2-aylik-esc-gonulluluk-projesi/",
+        "platform": "Erasmusgram"
+    },
+    {
+        "baslik": "Portekiz, Torres Vedras: 20 Günlük Kısa Dönem ESC Projesi",
+        "link": "https://www.erasmusgram.com/portekiz-torres-vedras-20-gunluk-kisa-donem-esc-projesi/",
+        "platform": "Erasmusgram"
+    },
+    {
         "baslik": "Yunanistan, Selanik: Kısa Dönem ESC Projesi",
         "link": "https://www.erasmusgram.com/yunanistan-selanik-kisa-donem-esc-projesi/",
         "platform": "Erasmusgram"
@@ -132,21 +147,6 @@
     {
         "baslik": "Systemic Education: Intuition in Youth Work with Martijn Meima",
         "link": "https://www.salto-youth.net/tools/european-training-calendar/training/systemic-education-intuition-in-youth-work-with-martijn-meima.15571/",
-        "platform": "SALTO-YOUTH"
-    },
-    {
-        "baslik": "Generations Together - Training Course on Strengthening Solidarity Through Youth Work",
-        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/generations-together-training-course-on-strengthening-solidarity-through-youth-work.15550/",
-        "platform": "SALTO-YOUTH"
-    },
-    {
-        "baslik": "Human Seeds: A training for trainers in Peace Education and Mediation",
-        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/human-seeds-a-training-for-trainers-in-peace-education-and-mediation.15601/",
-        "platform": "SALTO-YOUTH"
-    },
-    {
-        "baslik": "Empowering Youth Workers in the Age of AI",
-        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/empowering-youth-workers-in-the-age-of-ai.15645/",
         "platform": "SALTO-YOUTH"
     }
 ]
