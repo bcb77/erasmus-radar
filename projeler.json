@@ -1,5 +1,10 @@
 [
     {
+        "baslik": "ROOTS - Growing Inclusion Through Non-Formal Learning",
+        "link": "https://www.salto-youth.net/tools/european-training-calendar/training/roots-growing-inclusion-through-non-formal-learning.15554/",
+        "platform": "SALTO-YOUTH"
+    },
+    {
         "baslik": "AI, Discrimination and Public Health",
         "link": "https://www.salto-youth.net/tools/european-training-calendar/training/ai-discrimination-and-public-health.15680/",
         "platform": "SALTO-YOUTH"
@@ -143,10 +148,5 @@
         "baslik": "Vision & Compass: Map your 2027 Workshop",
         "link": "https://www.salto-youth.net/tools/european-training-calendar/training/vision-compass-map-your-2027-workshop.15659/",
         "platform": "SALTO-YOUTH"
-    },
-    {
-        "baslik": "Dışişleri Bakanlığı Avrupa Birliği Başkanlığı’ndan Aylık Yaklaşık 840 Euro Destekli Program",
-        "link": "https://www.erasmusgram.com/disisleri-bakanligi-avrupa-birligi-baskanligindan-aylik-yaklasik-840-euro-destekli-program/",
-        "platform": "Erasmusgram"
     }
 ]
