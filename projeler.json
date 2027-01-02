@@ -1,5 +1,15 @@
 [
     {
+        "baslik": "Antalya: 4 Günlük Erasmus+ Eğitim Projesi",
+        "link": "https://www.erasmusgram.com/antalya-4-gunluk-erasmus-egitim-projesi/",
+        "platform": "Erasmusgram"
+    },
+    {
+        "baslik": "Arnavutluk, Tiran: 5 Gün Erasmus+ Projesi",
+        "link": "https://www.erasmusgram.com/arnavutluk-tiran-5-gun-erasmus-projesi/",
+        "platform": "Erasmusgram"
+    },
+    {
         "baslik": "Türkiye Eğitim Kursu Projesi",
         "link": "https://www.eplusturkiye.org/proje/turkiye-egitim-kursu-projesi-33/",
         "platform": "Erasmus+ Türkiye"
@@ -138,15 +148,5 @@
         "baslik": "İrlanda Çalışma Ziyareti Projesi",
         "link": "https://www.eplusturkiye.org/proje/irlanda-yousport-study-visit-2027/",
         "platform": "Erasmus+ Türkiye"
-    },
-    {
-        "baslik": "Fransa ESC Gönüllülük Projesi!",
-        "link": "https://www.eplusturkiye.org/proje/fransa-esc-gonulluluk-projesi-catfarm-2027/",
-        "platform": "Erasmus+ Türkiye"
-    },
-    {
-        "baslik": "İspanya, Alcalá la Real: Kısa Dönem Yurt Dışı Projesi",
-        "link": "https://www.erasmusgram.com/ispanya-alcala-la-real-kisa-donem-yurt-disi-projesi/",
-        "platform": "Erasmusgram"
     }
 ]
