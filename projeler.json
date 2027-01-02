@@ -1,5 +1,20 @@
 [
     {
+        "baslik": "Türkiye Eğitim Kursu Projesi",
+        "link": "https://www.eplusturkiye.org/proje/turkiye-egitim-kursu-projesi-33/",
+        "platform": "Erasmus+ Türkiye"
+    },
+    {
+        "baslik": "Almanya Uzun Dönem ESC Projesi",
+        "link": "https://www.eplusturkiye.org/proje/almanya-uzun-donem-esc-projesi-60/",
+        "platform": "Erasmus+ Türkiye"
+    },
+    {
+        "baslik": "Malta Eğitim Kursu Projesi",
+        "link": "https://www.eplusturkiye.org/proje/malta-erasmus-egitim-kursu-robolink-2027/",
+        "platform": "Erasmus+ Türkiye"
+    },
+    {
         "baslik": "ERASMUS+ YOUTH PARTNERSHIP-BUILDING WEBINARS (KA2) SMALL-SCALE PARTNERSHIPS BETWEEN THE UNITED KINGDOM AND EUROPE",
         "link": "https://www.salto-youth.net/tools/european-training-calendar/training/erasmus-youth-partnership-building-webinars-ka2-small-scale-partnerships-between-the-united-kingdom-and-europe.15667/",
         "platform": "SALTO-YOUTH"
@@ -132,21 +147,6 @@
     {
         "baslik": "İspanya, Alcalá la Real: Kısa Dönem Yurt Dışı Projesi",
         "link": "https://www.erasmusgram.com/ispanya-alcala-la-real-kisa-donem-yurt-disi-projesi/",
-        "platform": "Erasmusgram"
-    },
-    {
-        "baslik": "İspanya , Miraflores de la Sierra : 7 Gün Gençlik Değişimi",
-        "link": "https://www.erasmusgram.com/ispanya-miraflores-de-la-sierra-7-gun-genclik-degisimi/",
-        "platform": "Erasmusgram"
-    },
-    {
-        "baslik": "Finlandiya, Pargas: 5 Günlük Uluslararası Eğitim Projesi",
-        "link": "https://www.erasmusgram.com/finlandiya-pargas-5-gunluk-uluslararasi-egitim-projesi/",
-        "platform": "Erasmusgram"
-    },
-    {
-        "baslik": "UEFA İstanbul’daki Final için Gönüllüler Arıyor",
-        "link": "https://www.erasmusgram.com/uefa-istanbuldaki-final-icin-gonulluler-ariyor/",
         "platform": "Erasmusgram"
     }
 ]
